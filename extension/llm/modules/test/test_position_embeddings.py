@@ -10,7 +10,7 @@ import unittest
 
 import torch
 from executorch.exir import EdgeCompileConfig, to_edge
-from executorch.extension.llm.modules import (
+from executorch.extension.llm.modules._position_embeddings import (
     replace_tile_positional_embedding,
     replace_tiled_token_positional_embedding,
     TiledTokenPositionalEmbedding,
